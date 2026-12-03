@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nixo · Privacy policy</title>
+<meta name="description" content="What Nixo keeps on your phone, what leaves it, and your rights.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,900&family=Geist:wght@400;600&display=swap">
+<style>
+/* Nixo's privacy policy. Source of truth: docs/legal/privacy.html in the Nixo repo;
+   published by copying it to yakseon/nixo-legal at /privacy/index.html. */
+:root{--cobalt:#1238D6;--ink:#111111;--soft:#3A3D42;--line:#E2E4E8;--bg:#FFFFFF}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Geist,system-ui,-apple-system,sans-serif;-webkit-text-size-adjust:100%}
+header{background:var(--cobalt);color:#FFFFFF;padding:48px max(5vw,20px) 40px}
+header .in,main{max-width:720px;margin:0 auto}
+.brand{font-family:Archivo,system-ui,sans-serif;font-stretch:125%;font-weight:900;font-size:20px;letter-spacing:.5px}
+h1{font-family:Archivo,system-ui,sans-serif;font-stretch:125%;font-weight:900;font-size:clamp(32px,7vw,48px);line-height:1.02;text-transform:uppercase;margin:28px 0 12px}
+header p{margin:0;color:#DCE3FF;font-size:16px}
+main{padding:40px max(5vw,20px) 64px}
+.short{border:2px solid var(--ink);border-radius:20px;padding:20px 22px;margin:0 0 36px}
+.short h2{margin-top:0}
+h2{font-family:Archivo,system-ui,sans-serif;font-stretch:125%;font-weight:900;font-size:20px;line-height:1.15;text-transform:uppercase;margin:40px 0 10px}
+p,li{color:var(--ink)}
+ul{padding-left:22px}
+li{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{font-weight:600}
+a{color:var(--cobalt);text-underline-offset:3px}
+footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line);margin-top:48px;padding-top:16px}
+@media(max-width:600px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tr{padding:10px 0;border-bottom:1px solid var(--line)}
+  td{border:0;padding:3px 0}
+  td::before{content:attr(data-l);display:block;font-weight:600;font-size:13px;color:var(--soft)}
+}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <div class="brand">NIXO</div>
+  <h1>Privacy policy</h1>
+  <p>Nixo · Quit Nicotine Pouches. Last updated 3 December 2026.</p>
+</div></header>
+<main>
+
+<section class="short">
+  <h2>The short version</h2>
+  <ul>
+    <li>There's no account. You never give us an email or a password.</li>
+    <li>Everything you tell Nixo about your habit stays on your phone: your cravings, slips, pouches, reasons, name and plan. We never see it.</li>
+    <li>A few things do leave your phone: your purchase (to unlock the app), anonymous usage and crash reports (to fix and improve it), and, only if you tap Allow when iOS asks, your install and purchase (to measure our ads).</li>
+    <li>We don't sell your data.</li>
+    <li>Delete all my data in Settings wipes everything on your phone.</li>
+  </ul>
+</section>
+
+<h2>Who we are</h2>
+<p>Nixo is made by Scranly Ltd, the controller of the personal data described here. Questions or requests: <a href="mailto:yakhoub.s@akseon.com">yakhoub.s@akseon.com</a>.</p>
+
+<h2>What stays on your phone</h2>
+<p>Nixo keeps these on your iPhone only. They're never sent to us or to anyone else:</p>
+<ul>
+  <li>your quit profile: what you use, how much, the strength, what a can costs, your quit date and plan, and the name you give (if you give one);</li>
+  <li>your reasons, your pledge and the moments that are hardest for you;</li>
+  <li>every craving, slip and pouch you log, and your days, money saved, XP and rank;</li>
+  <li>the numbers your Home Screen widgets show;</li>
+  <li>your settings, such as the theme and the Face ID lock.</li>
+</ul>
+<p>Some quiz answers, such as your symptoms and worries, are used to build your plan on the screen and aren't kept at all.</p>
+<p>Face ID is handled by iOS: Nixo only learns whether it succeeded. Notifications are scheduled on your phone, not sent from a server.</p>
+<p>If you back up your iPhone to iCloud or a computer, that backup may include Nixo's data. Backups are run by Apple and you, not by us.</p>
+
+<h2>What leaves your phone, and why</h2>
+<table>
+  <thead><tr><th>Service</th><th>What it gets</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td data-l="Service">Apple</td><td data-l="What it gets">Your payment, through the App Store</td><td data-l="Why">To take payment. We never see your card or Apple ID.</td></tr>
+    <tr><td data-l="Service">RevenueCat</td><td data-l="What it gets">Your purchase and subscription status, with a random ID made for this app</td><td data-l="Why">To know you've paid, and to restore it on a new phone.</td></tr>
+    <tr><td data-l="Service">PostHog</td><td data-l="What it gets">Anonymous usage events, such as which onboarding screens were seen and how you heard about Nixo, with a random ID, your device model and iOS version</td><td data-l="Why">To see where people get stuck and improve the app. Never your logs, answers, reasons or name.</td></tr>
+    <tr><td data-l="Service">Sentry</td><td data-l="What it gets">Crash and error reports: what went wrong in the code, device model, iOS and app version</td><td data-l="Why">To find and fix bugs. Reports carry no logs, answers or name.</td></tr>
+    <tr><td data-l="Service">AppsFlyer</td><td data-l="What it gets">Only if you tap Allow on Apple's tracking prompt: your device's advertising ID, that you installed Nixo and, if you subscribe, that you did and for how much</td><td data-l="Why">To tell whether an ad on TikTok or Meta (Facebook, Instagram) led to the install. AppsFlyer passes the install and purchase to TikTok and Meta for that. Nothing about your habit or your progress is sent.</td></tr>
+  </tbody>
+</table>
+<p>If you tap Ask App Not to Track, AppsFlyer gets nothing that identifies your device, and nothing is passed to TikTok or Meta to link to you. You can change your choice any time in iOS Settings › Privacy &amp; Security › Tracking.</p>
+<p>These companies act for us under contracts that limit what they can do with the data. Some are based in, or process data in, the United States. Where data leaves the UK or the EEA, we rely on the safeguards the law requires, such as the UK–US data bridge or standard contractual clauses.</p>
+
+<h2>Our legal basis (UK and EU)</h2>
+<ul>
+  <li><b>Contract:</b> handling your purchase and subscription.</li>
+  <li><b>Legitimate interests:</b> anonymous usage events and crash reports, to keep the app working and make it better. You can object at any time (see Your rights).</li>
+  <li><b>Consent:</b> AppsFlyer and the ad measurement it does, given through Apple's tracking prompt. You can withdraw it in iOS Settings at any time.</li>
+</ul>
+
+<h2>How long it's kept</h2>
+<ul>
+  <li>On your phone: until you delete it (Settings › Delete all my data) or delete the app.</li>
+  <li>Purchase records: as long as your subscription lasts, then as long as tax and accounting law requires.</li>
+  <li>Usage events: up to 12 months.</li>
+  <li>Crash reports: up to 90 days.</li>
+  <li>Ad measurement data: up to 24 months.</li>
+</ul>
+
+<h2>Your rights</h2>
+<p>Wherever you live, you can ask us what we hold about you, ask us to correct or delete it, ask for a copy, or object to how we use it. In the UK, the EU and Norway these are your rights under the GDPR, which also lets you restrict how we use your data and withdraw consent. Email <a href="mailto:yakhoub.s@akseon.com">yakhoub.s@akseon.com</a>. Because there's no account, we'll ask for what we need to find your data, such as roughly when you subscribed. We'll answer within a month.</p>
+<p>If you're unhappy with our answer, you can complain to the UK Information Commissioner's Office (<a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>) or to the data protection authority where you live.</p>
+<p><b>US residents:</b> we don't sell personal information. Passing your install and purchase to TikTok and Meta to measure ads may count as "sharing" under some state laws. It only happens if you allow tracking, and turning tracking off in iOS Settings opts you out.</p>
+
+<h2>Children</h2>
+<p>Nixo is for adults. It's not meant for anyone under 18, and we don't knowingly collect data from children.</p>
+
+<h2>Changes</h2>
+<p>If we change what Nixo collects, we'll update this page and the date at the top before the change reaches the app. If a change needs your consent, the app will ask first.</p>
+
+<footer>Scranly Ltd · <a href="mailto:yakhoub.s@akseon.com">yakhoub.s@akseon.com</a> · Terms of use: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple's standard licence agreement</a></footer>
+</main>
+</body>
+</html>
